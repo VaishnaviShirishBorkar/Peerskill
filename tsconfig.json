@@ -22,6 +22,6 @@
       "@/*": ["./*"]
     }
   },
-  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
+  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts", "app/lib/dbConnect.js", "app/models/Booking.js", "app/models/User.js", "app/models/Skill.js", "app/lib/authOptions.js", "app/api/auth/[...nextauth]/route.js"],
   "exclude": ["node_modules"]
 }
