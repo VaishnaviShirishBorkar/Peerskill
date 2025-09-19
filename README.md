@@ -1,25 +1,20 @@
-
----
-
-## 📘 **PeerSkill – Skill-Sharing Platform**  
-
-```markdown
 # PeerSkill – Skill-Sharing Platform
 
-A peer-to-peer learning platform where users can offer and book sessions in exchange for tokens.  
-AI-assisted skill posting using Gemini AI.
+A peer-to-peer skill-sharing platform where users can offer and book learning sessions in exchange for tokens.  
+AI-assisted skill descriptions powered by Gemini AI.
 
 ## 🚀 Features
-- Token-based skill-sharing system
-- Personalized dashboards (teaching + learning sessions)
-- Booking workflows with meet link integration
-- MongoDB + API routes for secure backend
-- Gemini AI auto-suggestions for skill descriptions
+- Token-based skill-sharing system  
+- Booking workflows with meet link integration  
+- Personalized dashboards (teaching & learning sessions)  
+- Gemini AI auto-suggestions for skill descriptions and tags  
+- Secure MongoDB backend with API routes  
 
 ## 🛠 Tech Stack
-- Next.js
-- MongoDB
-- Gemini AI API
+- Next.js  
+- MongoDB  
+- Node.js, Express  
+- Gemini AI API  
 
 ## 📦 Installation
 ```bash
